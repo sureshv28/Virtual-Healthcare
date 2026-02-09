@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* NAVBAR */
+nav{
+    width: 100%;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+span{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    background-color: #0b57d0;
+    color: white;
+    border-radius: 25px;
+    margin-right: 7px;
+}
+
+.left-nav{
+    margin-left: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.right-nav{
+    display: flex;
+    align-items: center;
+}
+
+.right-nav a{
+    text-decoration: none;
+    color: gray;
+    font-size: 18px;
+    margin-left: 20px;
+    
+}
+
+
+.right-nav a:hover{
+    color: black;
+}
+
+
+a{
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+}
+
+
+.service-text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+.service-text h1{
+    font-size: 42px;
+    font-weight: bold;
+}
+
+p{
+    letter-spacing: 1px;
+    word-spacing: 3px;
+    line-height: 25px;
+    font-size: 18px;
+    margin-top: 20px;
+    color: gray;
+}
+.box{
+    background-color: #f5f5f5;
+    margin-left: 40px;
+    margin-right: 80px;
+    padding: 50px;
+    border-radius: 12px;
+    min-height: 150px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    grid-template-rows: auto;
+    grid-column: auto;
+    gap: 40px;
+    padding: 50px 20px;
+}
+
+
+.box{
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.box:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+.box img{
+    width: 80px;
+    height: 80px;
+    margin-bottom: 20px;
+}
+
+
+@media (max-width: 768px){
+
+    nav{
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .right-nav{
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+    }
+}
